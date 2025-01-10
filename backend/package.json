@@ -5,9 +5,9 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
-    "build": "npm i"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js",
+    "build": "node init && npm i"
   },
   "keywords": [],
   "author": "MamadTaheri68",
